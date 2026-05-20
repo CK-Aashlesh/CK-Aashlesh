@@ -8,7 +8,7 @@
 ```
  
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Syne&weight=800&size=38&pause=1000&color=FF4500&center=true&vCenter=true&width=720&height=100&lines=C.K.+Aashlesh+Kumar.;Builder.+Learner.+Dreamer.;Full+Stack+Dev+in+the+making." alt="CK Aashlesh Kumar" />
+  <img src="https://readme-typing-svg.demolab.com?font=Syne&weight=800&size=38&pause=1000&color=FF4500&center=true&vCenter=true&width=720&height=100&lines=C.K.+Aashlesh+Kumar" alt="CK Aashlesh Kumar" />
 </h1>
 <p align="center">
   Building things for the web — one commit at a time.<br/>
