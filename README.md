@@ -63,6 +63,12 @@
   <a href="https://www.linkedin.com/in/ck-aashlesh-64ba852b4/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=ffffff" />
   </a>
+
+  &nbsp;
+
+  <a href="https://aashlesh.spherehive.in" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=firefox&logoColor=00D9FF" />
+  </a>
 </p>
 
 ---
@@ -85,24 +91,19 @@
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=CK-Aashlesh&theme=tokyonight&hide_border=true&background=0d1117&stroke=00D9FF&ring=FF4500&fire=8B5CF6&currStreakLabel=8b8b8b&sideLabels=8b8b8b&dates=8b8b8b" alt="GitHub Streak" />
-</p>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=CK-Aashlesh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=FF4500&icon_color=00D9FF&text_color=8b8b8b"/>
 
----
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CK-Aashlesh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=8B5CF6&text_color=8b8b8b"/>
+</p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=CK-Aashlesh&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00D9FF&line=FF4500&point=8B5CF6" alt="Activity Graph" />
+  <img src="https://streak-stats.demolab.com?user=CK-Aashlesh&theme=tokyonight&hide_border=true&background=0d1117&stroke=00D9FF&ring=FF4500&fire=8B5CF6&currStreakLabel=8b8b8b&sideLabels=8b8b8b&dates=8b8b8b"/>
 </p>
-
----
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CK-Aashlesh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=FF4500&icon_color=00D9FF&text_color=8b8b8b" alt="GitHub Stats" />
-
-  &nbsp;
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CK-Aashlesh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=8B5CF6&text_color=8b8b8b" alt="Top Languages" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=CK-Aashlesh&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00D9FF&line=FF4500&point=8B5CF6"/>
 </p>
+
 
 ---
 
