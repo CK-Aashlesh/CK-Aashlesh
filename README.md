@@ -13,7 +13,7 @@
 </h1>
 
 <p align="center">
-  Building things for the web — one commit at a time.<br/>
+  Building things for the web - one commit at a time.<br/>
   React enthusiast &nbsp;·&nbsp; Node.js builder &nbsp;·&nbsp; Student @ KVGCE.
 </p>
 
