@@ -16,7 +16,7 @@
 <tr>
 <td width="68%" valign="middle">
 
-Hey! I'm **C.K. Aashlesh Kumar** — a passionate developer, curious learner and a tech enthusiast. I love building web applications, exploring new technologies and turning ideas into reality through code.
+Hey! I'm **C.K. Aashlesh Kumar** - a passionate developer, curious learner and a tech enthusiast. I love building web applications, exploring new technologies and turning ideas into reality through code.
 
 Currently pursuing Computer Science at **KVGCE**, and always striving to learn, improve and contribute to the developer community.
 
