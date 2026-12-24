@@ -97,7 +97,7 @@ const aashlesh = {
   <img src="https://img.shields.io/badge/Gmail-111111?style=for-the-badge&logo=gmail&logoColor=EA4335" />
 </a>
 <br/>
-<a href="https://aashlesh.spherehive.in">
+<a href="https://aashlesh.in">
   <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
