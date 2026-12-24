@@ -10,7 +10,7 @@
 
 ---
 
-<h2 align="center">♟ About me</h2>
+<h2 align="center">About me</h2>
 
 <table width="100%">
 <tr>
@@ -33,7 +33,7 @@ Currently pursuing Computer Science at **KVGCE**, and always striving to learn, 
 
 ---
 
-<h2 align="center">⚙️ Technologies</h2>
+<h2 align="center">Technologies</h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/C++-111111?style=for-the-badge&logo=cplusplus&logoColor=659AD2" />
