@@ -10,7 +10,8 @@
 
 ---
 
-<h2 align="center">About me</h2>
+<h2 align="center">About me <br/><br/></h2>
+
 
 <table width="100%">
 <tr>
@@ -27,13 +28,9 @@ Currently pursuing Computer Science at **KVGCE**, and always striving to learn, 
 </tr>
 </table>
 
-<p align="center">
-  <b>Code Hard, Dream Harder</b>
-</p>
-
 ---
 
-<h2 align="center">Technologies</h2>
+<h2 align="center">Technologies <br/><br/></h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/C++-111111?style=for-the-badge&logo=cplusplus&logoColor=659AD2" />
@@ -56,7 +53,7 @@ Currently pursuing Computer Science at **KVGCE**, and always striving to learn, 
 
 ---
 
-<h2 align="center">Statistics</h2>
+<h2 align="center">Statistics <br/><br/></h2>
 
 <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=CK-Aashlesh&show_icons=true&theme=transparent&hide_border=true&bg_color=00000000&title_color=FFFFFF&icon_color=00D9FF&text_color=FFFFFF" alt="Aashlesh's GitHub statistics" />
