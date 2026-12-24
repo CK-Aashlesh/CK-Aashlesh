@@ -87,18 +87,15 @@ const aashlesh = {
 <a href="https://github.com/CK-Aashlesh">
   <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logoColor=white" />
 </a>
-<br/><br/>
-
+<br/>
 <a href="https://www.linkedin.com/in/ck-aashlesh-64ba852b4/">
   <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logoColor=0A66C2" />
 </a>
-<br/><br/>
-
+<br/>
 <a href="mailto:aashleshkumar87@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-111111?style=for-the-badge&logoColor=EA4335" />
 </a>
-<br/><br/>
-
+<br/>
 <a href="https://aashlesh.in">
   <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logoColor=white" />
 </a>
