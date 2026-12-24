@@ -3,9 +3,9 @@
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/🟠_Student_@_KVGCE-111111?style=for-the-badge&labelColor=111111" />
-  <img src="https://img.shields.io/badge/🔵_Based_in_India-111111?style=for-the-badge&labelColor=111111" />
-  <img src="https://img.shields.io/badge/🟣_React_|_Node.js_|_JavaScript_|_Git-111111?style=for-the-badge&labelColor=111111" />
+  <img src="https://img.shields.io/badge/_Student_@_KVGCE-111111?style=for-the-badge&labelColor=111111" />
+  <img src="https://img.shields.io/badge/_Based_in_India-111111?style=for-the-badge&labelColor=111111" />
+  <img src="https://img.shields.io/badge/_React_|_Node.js_|_JavaScript_|_Git-111111?style=for-the-badge&labelColor=111111" />
 </p>
 
 ---
@@ -28,7 +28,7 @@ Currently pursuing Computer Science at **KVGCE**, and always striving to learn, 
 </table>
 
 <p align="center">
-  ⚡ <b>Code Hard, Dream Harder</b>
+  <b>Code Hard, Dream Harder</b>
 </p>
 
 ---
@@ -56,7 +56,7 @@ Currently pursuing Computer Science at **KVGCE**, and always striving to learn, 
 
 ---
 
-<h2 align="center">📈 Statistics</h2>
+<h2 align="center">Statistics</h2>
 
 <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=CK-Aashlesh&show_icons=true&theme=transparent&hide_border=true&bg_color=00000000&title_color=FFFFFF&icon_color=00D9FF&text_color=FFFFFF" alt="Aashlesh's GitHub statistics" />
@@ -73,7 +73,7 @@ Currently pursuing Computer Science at **KVGCE**, and always striving to learn, 
 <tr>
 <td width="62%" valign="top">
 
-<h2>⭐ Current Focus</h2>
+<h2>Current Focus</h2>
 
 ```js
 const aashlesh = {
@@ -85,25 +85,25 @@ const aashlesh = {
 </td>
 <td width="38%" valign="top" align="center">
 
-<h2>🤝 Let's Connect!</h2>
+<h2>Let's Connect!</h2>
 
 <a href="https://github.com/CK-Aashlesh">
-  <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logoColor=white" />
 </a>
 <br/><br/>
 
 <a href="https://www.linkedin.com/in/ck-aashlesh-64ba852b4/">
-  <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
+  <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logoColor=0A66C2" />
 </a>
 <br/><br/>
 
 <a href="mailto:aashleshkumar87@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-111111?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+  <img src="https://img.shields.io/badge/Gmail-111111?style=for-the-badge&logoColor=EA4335" />
 </a>
 <br/><br/>
 
 <a href="https://aashlesh.in">
-  <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logoColor=white" />
 </a>
 
 </td>
