@@ -12,7 +12,7 @@
 
 <h2 align="center">♟ About me</h2>
 
-<table>
+<table width="100%">
 <tr>
 <td width="68%" valign="middle">
 
@@ -22,7 +22,7 @@ Currently pursuing Computer Science at **KVGCE**, and always striving to learn, 
 
 </td>
 <td width="32%" align="center" valign="middle">
-  <img src="assets/brain.png" width="100%" alt="Astronaut floating in space" />
+  <img src="assets/brain.png" width="100%" alt="Brain illustration" />
 </td>
 </tr>
 </table>
@@ -44,6 +44,8 @@ Currently pursuing Computer Science at **KVGCE**, and always striving to learn, 
   <img src="https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=1572B6" />
   <img src="https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=339933" />
+  <img src="https://img.shields.io/badge/Express.js-111111?style=for-the-badge&logo=express&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/MongoDB-111111?style=for-the-badge&logo=mongodb&logoColor=47A248" />
   <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=F05032" />
   <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=FFFFFF" />
   <img src="https://img.shields.io/badge/VS_Code-111111?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" />
@@ -62,12 +64,12 @@ Currently pursuing Computer Science at **KVGCE**, and always striving to learn, 
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=CK-Aashlesh&bg_color=000000&color=FFFFFF&line=C084FC&point=FFFFFF&area=true&hide_border=true&custom_title=Aashlesh's%20Contribution%20Graph" alt="Aashlesh's contribution graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=CK-Aashlesh&bg_color=0d1117&color=ffffff&line=00d9ff&point=ffffff&area=true&hide_border=true" alt="Aashlesh's GitHub contribution graph" />
 </p>
 
 ---
 
-<table>
+<table width="100%">
 <tr>
 <td width="62%" valign="top">
 
@@ -88,15 +90,18 @@ const aashlesh = {
 <a href="https://github.com/CK-Aashlesh">
   <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<br/>
+<br/><br/>
+
 <a href="https://www.linkedin.com/in/ck-aashlesh-64ba852b4/">
   <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
 </a>
-<br/>
+<br/><br/>
+
 <a href="mailto:aashleshkumar87@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-111111?style=for-the-badge&logo=gmail&logoColor=EA4335" />
 </a>
-<br/>
+<br/><br/>
+
 <a href="https://aashlesh.in">
   <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
