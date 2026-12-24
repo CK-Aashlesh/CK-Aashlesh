@@ -22,7 +22,7 @@ Currently pursuing Computer Science at **KVGCE**, and always striving to learn, 
 
 </td>
 <td width="32%" align="center" valign="middle">
-  <img src="assets/astronaut.png" width="100%" alt="Astronaut floating in space" />
+  <img src="assets/brain.png" width="100%" alt="Astronaut floating in space" />
 </td>
 </tr>
 </table>
