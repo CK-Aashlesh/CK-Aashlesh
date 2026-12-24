@@ -33,22 +33,22 @@ Currently pursuing Computer Science at **KVGCE**, and always striving to learn, 
 <h2 align="center">Technologies <br/><br/></h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C++-111111?style=for-the-badge&logo=cplusplus&logoColor=659AD2" />
-  <img src="https://img.shields.io/badge/Java-111111?style=for-the-badge&logo=openjdk&logoColor=F89820" />
-  <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=FFD43B" />
-  <img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-  <img src="https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=E34F26" />
-  <img src="https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=1572B6" />
-  <img src="https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=339933" />
-  <img src="https://img.shields.io/badge/Express.js-111111?style=for-the-badge&logo=express&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/MongoDB-111111?style=for-the-badge&logo=mongodb&logoColor=47A248" />
-  <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=F05032" />
-  <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/VS_Code-111111?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" />
-  <img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=FCC624" />
-  <img src="https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logo=mysql&logoColor=4479A1" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-111111?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" />
+  <img src="https://img.shields.io/badge/C++-111111?style=for-the-badge&logoColor=659AD2" />
+  <img src="https://img.shields.io/badge/Java-111111?style=for-the-badge&logoColor=F89820" />
+  <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logoColor=FFD43B" />
+  <img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logoColor=F7DF1E" />
+  <img src="https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logoColor=E34F26" />
+  <img src="https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logoColor=1572B6" />
+  <img src="https://img.shields.io/badge/React-111111?style=for-the-badge&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logoColor=339933" />
+  <img src="https://img.shields.io/badge/Express.js-111111?style=for-the-badge&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/MongoDB-111111?style=for-the-badge&logoColor=47A248" />
+  <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logoColor=F05032" />
+  <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/VS_Code-111111?style=for-the-badge&logoColor=007ACC" />
+  <img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logoColor=FCC624" />
+  <img src="https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logoColor=4479A1" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-111111?style=for-the-badge&logoColor=06B6D4" />
 </p>
 
 ---
