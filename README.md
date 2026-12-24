@@ -1,3 +1,8 @@
+
+<div align="center">
+  <img src="assets/aashlesh-github-banner.png" width="100%" alt="Welcome to Aashlesh's GitHub" />
+</div>
+
 <div align="right">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=CK-Aashlesh.CK-Aashlesh&style=flat-square&color=FF4500" />
 </div>
@@ -13,8 +18,8 @@
 </h1>
 
 <p align="center">
-  Building things for the web - one commit at a time.<br/>
-  React enthusiast &nbsp;·&nbsp; Node.js builder &nbsp;·&nbsp; Student @ KVGCE.
+  Building things for the web — one commit at a time.<br/>
+  Curious learner &nbsp;·&nbsp; Full Stack Developer in progress &nbsp;·&nbsp; Student @ KVGCE.
 </p>
 
 <div align="center">
@@ -29,62 +34,56 @@
 
 ## 🚀 About Me
 
-<div align="center">
-  <img src="https://img.shields.io/badge/🎓%20Currently-Student%20at%20KVGCE-0d1117?style=for-the-badge&labelColor=0d1117&color=FF4500" />
+Hey! I'm **C.K. Aashlesh Kumar**, a Computer Science student at **KVGCE**, passionate about technology and building useful things with code.
 
-  <img src="https://img.shields.io/badge/🔭%20Building-Full%20Stack%20Web%20Projects-0d1117?style=for-the-badge&labelColor=0d1117&color=00D9FF" />
+I enjoy exploring how websites and applications work — from creating clean, responsive user interfaces to understanding the logic that powers them behind the scenes. I like turning ideas into real projects, experimenting with new tools, and learning by building.
 
-  <img src="https://img.shields.io/badge/💬%20Ask%20me%20about-React%20·%20Node.js%20·%20JavaScript-0d1117?style=for-the-badge&labelColor=0d1117&color=8B5CF6" />
+- 🎓 Currently pursuing Computer Science at KVGCE.
+- 💻 Interested in Full Stack Web Development and software engineering.
+- 🌱 Improving my skills in React, Node.js, JavaScript, Python, and backend development.
+- 🔍 Enjoy solving problems, exploring new technologies, and learning through hands-on projects.
+- 🤝 Open to collaborating, sharing ideas, and learning from other developers.
 
-  <a href="https://github.com/CK-Aashlesh/CK-Aashlesh/issues">
-    <img src="https://img.shields.io/badge/💡%20Got%20a%20question%3F-Let's%20talk%20→-0d1117?style=for-the-badge&labelColor=0d1117&color=00D9FF" />
-  </a>
-
-  <img src="https://img.shields.io/badge/⚡%20Motto-Code%20Hard%2C%20Dream%20Harder-0d1117?style=for-the-badge&labelColor=0d1117&color=FF4500" />
-</div>
+> **Code hard, stay curious, and keep improving.**
 
 ---
 
-## 🌐 Connect
+## 🧭 What I'm Working Towards
 
-<p align="left">
-  <a href="mailto:aashleshkumar87@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-111111?style=for-the-badge&logo=gmail&logoColor=EA4335" />
-  </a>
-
-  &nbsp;
-
-  <a href="https://github.com/CK-Aashlesh" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=ffffff" />
-  </a>
-
-  &nbsp;
-
-  <a href="https://www.linkedin.com/in/ck-aashlesh-64ba852b4/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=ffffff" />
-  </a>
-
-  &nbsp;
-
-  <a href="https://aashlesh.spherehive.in" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=firefox&logoColor=00D9FF" />
-  </a>
-</p>
+- Building practical full-stack applications.
+- Strengthening my frontend and backend development skills.
+- Writing cleaner, more maintainable code.
+- Learning software design, APIs, databases, and deployment.
+- Exploring open-source projects and collaborating with developers.
 
 ---
 
 ## 🛠 Stack & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,javascript,html,css,git,github,vscode,python&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=react,nodejs,javascript,html,css,python,java,cpp,mysql,git,github,vscode&theme=dark" />
 </p>
 
 <p align="center">
   ⚛️ <b>React</b> &nbsp;•&nbsp;
   🟢 <b>Node.js</b> &nbsp;•&nbsp;
   💻 <b>JavaScript</b> &nbsp;•&nbsp;
-  🐍 <b>Python</b>
+  🐍 <b>Python</b> &nbsp;•&nbsp;
+  ☕ <b>Java</b> &nbsp;•&nbsp;
+  🗄️ <b>MySQL</b>
 </p>
+
+---
+
+## 📌 Featured Work
+
+<p align="center">
+  <a href="https://github.com/CK-Aashlesh?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20my%20repositories-111111?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+I use my repositories to practise, experiment, and build projects as I learn. Check back as I keep adding new work.
 
 ---
 
@@ -92,7 +91,6 @@
 
 <p align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=CK-Aashlesh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=FF4500&icon_color=00D9FF&text_color=8b8b8b"/>
-
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CK-Aashlesh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=8B5CF6&text_color=8b8b8b"/>
 </p>
 
@@ -104,7 +102,6 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=CK-Aashlesh&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00D9FF&line=FF4500&point=8B5CF6"/>
 </p>
 
-
 ---
 
 ## ⚡ Current Focus
@@ -112,10 +109,34 @@
 ```js
 const aashlesh = {
   learning: ["React", "Node.js", "Backend Development"],
-  workingOn: ["Full Stack Projects", "Open Source"],
-  funFact: "I turn coffee into code ☕"
+  building: ["Full Stack Projects", "Web Applications"],
+  improving: ["Problem Solving", "Clean Code", "System Design"],
+  goal: "Become a skilled Full Stack Developer",
+  motto: "Code Hard, Dream Harder"
 };
 ```
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="mailto:aashleshkumar87@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-111111?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/CK-Aashlesh">
+    <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=ffffff" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/ck-aashlesh-64ba852b4/">
+    <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=ffffff" />
+  </a>
+  &nbsp;
+  <a href="https://aashlesh.spherehive.in">
+    <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=firefox&logoColor=00D9FF" />
+  </a>
+</p>
 
 ---
 
